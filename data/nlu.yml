@@ -1,0 +1,24 @@
+version: "3.1"
+
+nlu:
+- intent: greet
+  examples: |
+    - hi
+    - hello
+    - hey
+
+- intent: highest_salary
+  examples: |
+    - who has highest salary
+    - highest paid employee
+    - top salary
+
+- intent: average_performance
+  examples: |
+    - average performance
+    - performance rating average
+
+- intent: attrition_rate
+  examples: |
+    - attrition rate
+    - how many employees left

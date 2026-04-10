@@ -1,0 +1,17 @@
+version: "3.1"
+
+stories:
+- story: salary story
+  steps:
+  - intent: highest_salary
+  - action: action_highest_salary
+
+- story: performance story
+  steps:
+  - intent: average_performance
+  - action: action_avg_performance
+
+- story: attrition story
+  steps:
+  - intent: attrition_rate
+  - action: action_attrition_rate

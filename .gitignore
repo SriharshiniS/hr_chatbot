@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+.venv/
+env/
+
+# Rasa
+.rasa/
+models/
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log

@@ -1,0 +1,6 @@
+EmployeeID,Name,Department,Salary,Performance,Attrition
+101,John,IT,60000,4,No
+102,Sara,HR,50000,3,Yes
+103,David,Finance,70000,5,No
+104,Emma,IT,65000,2,Yes
+105,Alex,Sales,55000,4,No

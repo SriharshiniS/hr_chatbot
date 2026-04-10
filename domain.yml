@@ -1,0 +1,20 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - highest_salary
+  - average_performance
+  - attrition_rate
+
+responses:
+  utter_greet:
+    - text: "Hello! I am your HR assistant 🤖"
+
+  utter_goodbye:
+    - text: "Goodbye! Have a great day!"
+
+actions:
+  - action_highest_salary
+  - action_avg_performance
+  - action_attrition_rate
